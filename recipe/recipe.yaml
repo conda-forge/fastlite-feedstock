@@ -1,16 +1,14 @@
 schema_version: 1
 
 context:
-  python_min: '3.10'
-  name: fastlite
   version: "0.2.4"
 
 package:
-  name: ${{ name|lower }}
+  name: fastlite
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/fastlite-${{ version }}.tar.gz
+  url: https://pypi.org/packages/source/f/fastlite/fastlite-${{ version }}.tar.gz
   sha256: f1ac4329fe18c7bf027a09d05e856215ae9c2fc8e1c0044e110f9a8a36ea1995
 
 build:
@@ -22,7 +20,7 @@ requirements:
   host:
     - python ${{ python_min }}.*
     - pip
-    - setuptools >=64.0
+    - setuptools >=64.0,<81  # setup.py imports pkg_resources
   run:
     - python >=${{ python_min }}
     - apswutils >=0.1.2
@@ -32,7 +30,9 @@ tests:
       imports:
         - fastlite
       pip_check: true
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: A bit of extra usability for sqlite
