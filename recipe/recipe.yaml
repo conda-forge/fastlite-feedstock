@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.11"
+  version: "0.2.12"
 
 package:
   name: fastlite
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/fastlite/fastlite-${{ version }}.tar.gz
-  sha256: ad7ef48390507dc86807ec0c465f65fd231bf8c2b7c62caaa87deb5dec332fe9
+  sha256: 67246fa1f9373911addb7b9b566615c0c32fd81176cb91c329886479a3025a96
 
 build:
   number: 0
@@ -24,7 +24,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - apswutils >=0.1.6
-    - fastcore >=2.3.43
+    - fastcore >=2.3.45
     - sqlite-minutils >=4.0.10
 tests:
   - python:
