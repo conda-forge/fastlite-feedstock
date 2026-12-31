@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.12"
+  version: "0.2.13"
 
 package:
   name: fastlite
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/fastlite/fastlite-${{ version }}.tar.gz
-  sha256: 67246fa1f9373911addb7b9b566615c0c32fd81176cb91c329886479a3025a96
+  sha256: d46b9e2b5f2018def8f70a435d50ba10cc32abd076e1ca9985aef365390f227a
 
 build:
   number: 0
